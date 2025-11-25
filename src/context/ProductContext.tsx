@@ -35,12 +35,12 @@ export const ProductProvider = ({ children }: { children: ReactNode }) => {
   };
 
   const updateProduct = (id: string, updatedProduct: Product) => {
-    const newProducts = products.map((p) => (p.id === id ? updatedProduct : p));
+    const newProducts = products.map((p: Product) => (p.id === id ? updatedProduct : p));
     setProducts(newProducts);
   };
 
   const deleteProduct = (id: string) => {
-    const newProducts = products.filter((p) => p.id !== id);
+    const newProducts = products.filter((p: Product) => p.id !== id);
     setProducts(newProducts);
   };
 

@@ -49,7 +49,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
 
   const handleAddTag = () => {
     if (tagInput.trim() && !formData.tags.includes(tagInput.trim())) {
-      setFormData((prev) => ({
+      setFormData((prev: Product) => ({
         ...prev,
         tags: [...prev.tags, tagInput.trim()],
       }));
@@ -58,9 +58,9 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
   };
 
   const handleRemoveTag = (tag: string) => {
-    setFormData((prev) => ({
+    setFormData((prev: Product) => ({
       ...prev,
-      tags: prev.tags.filter((t) => t !== tag),
+      tags: prev.tags.filter((t: string) => t !== tag),
     }));
   };
 
@@ -104,7 +104,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                         type="text"
                         required
                         value={formData.name}
-                        onChange={(e) => setFormData((prev) => ({ ...prev, name: e.target.value }))}
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) => setFormData((prev: Product) => ({ ...prev, name: e.target.value }))}
                         className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                       />
                     </div>
@@ -116,7 +116,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                         type="text"
                         required
                         value={formData.brand}
-                        onChange={(e) => setFormData((prev) => ({ ...prev, brand: e.target.value }))}
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) => setFormData((prev: Product) => ({ ...prev, brand: e.target.value }))}
                         className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                       />
                     </div>
@@ -132,7 +132,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                         required
                         min="0"
                         value={formData.price}
-                        onChange={(e) => setFormData((prev) => ({ ...prev, price: Number(e.target.value) || 0 }))}
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) => setFormData((prev: Product) => ({ ...prev, price: Number(e.target.value) || 0 }))}
                         className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                       />
                     </div>
@@ -146,7 +146,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                         min="0.5"
                         step="0.5"
                         value={formData.volume}
-                        onChange={(e) => setFormData((prev) => ({ ...prev, volume: Number(e.target.value) || 0 }))}
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) => setFormData((prev: Product) => ({ ...prev, volume: Number(e.target.value) || 0 }))}
                         className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                       />
                     </div>
@@ -160,7 +160,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       type="text"
                       required
                       value={formData.type}
-                      onChange={(e) => setFormData((prev) => ({ ...prev, type: e.target.value }))}
+                      onChange={(e: React.ChangeEvent<HTMLInputElement>) => setFormData((prev: Product) => ({ ...prev, type: e.target.value }))}
                       className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                       placeholder="Интерьерная, Фасадная, Автомобильная..."
                     />
@@ -174,7 +174,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       type="url"
                       required
                       value={formData.image}
-                      onChange={(e) => setFormData((prev) => ({ ...prev, image: e.target.value }))}
+                      onChange={(e: React.ChangeEvent<HTMLInputElement>) => setFormData((prev: Product) => ({ ...prev, image: e.target.value }))}
                       className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                     />
                   </div>
@@ -187,7 +187,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       type="text"
                       required
                       value={formData.shortDescription}
-                      onChange={(e) => setFormData((prev) => ({ ...prev, shortDescription: e.target.value }))}
+                      onChange={(e: React.ChangeEvent<HTMLInputElement>) => setFormData((prev: Product) => ({ ...prev, shortDescription: e.target.value }))}
                       className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                     />
                   </div>
@@ -200,7 +200,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       required
                       rows={4}
                       value={formData.description}
-                      onChange={(e) => setFormData((prev) => ({ ...prev, description: e.target.value }))}
+                      onChange={(e: React.ChangeEvent<HTMLTextAreaElement>) => setFormData((prev: Product) => ({ ...prev, description: e.target.value }))}
                       className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
                     />
                   </div>
@@ -213,8 +213,8 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       <input
                         type="text"
                         value={formData.characteristics.base}
-                        onChange={(e) =>
-                          setFormData((prev) => ({
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                          setFormData((prev: Product) => ({
                             ...prev,
                             characteristics: { ...prev.characteristics, base: e.target.value },
                           }))
@@ -229,8 +229,8 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       <input
                         type="text"
                         value={formData.characteristics.coverage}
-                        onChange={(e) =>
-                          setFormData((prev) => ({
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                          setFormData((prev: Product) => ({
                             ...prev,
                             characteristics: { ...prev.characteristics, coverage: e.target.value },
                           }))
@@ -248,8 +248,8 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       <input
                         type="text"
                         value={formData.characteristics.dryingTime}
-                        onChange={(e) =>
-                          setFormData((prev) => ({
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                          setFormData((prev: Product) => ({
                             ...prev,
                             characteristics: { ...prev.characteristics, dryingTime: e.target.value },
                           }))
@@ -264,8 +264,8 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       <input
                         type="text"
                         value={formData.characteristics.manufacturer || ''}
-                        onChange={(e) =>
-                          setFormData((prev) => ({
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                          setFormData((prev: Product) => ({
                             ...prev,
                             characteristics: { ...prev.characteristics, manufacturer: e.target.value },
                           }))
@@ -283,8 +283,8 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       <input
                         type="text"
                         value={tagInput}
-                        onChange={(e) => setTagInput(e.target.value)}
-                        onKeyPress={(e) => {
+                        onChange={(e: React.ChangeEvent<HTMLInputElement>) => setTagInput(e.target.value)}
+                        onKeyPress={(e: React.KeyboardEvent<HTMLInputElement>) => {
                           if (e.key === 'Enter') {
                             e.preventDefault();
                             handleAddTag();
@@ -302,7 +302,7 @@ export default function ProductForm({ product, onSubmit, onClose, isOpen = true 
                       </button>
                     </div>
                     <div className="flex flex-wrap gap-2">
-                      {formData.tags.map((tag) => (
+                      {formData.tags.map((tag: string) => (
                         <span
                           key={tag}
                           className="px-3 py-1 bg-roxel-accent/10 dark:bg-roxel-accent/20 rounded-full text-sm text-roxel-accent dark:text-roxel-highlight flex items-center gap-2"
