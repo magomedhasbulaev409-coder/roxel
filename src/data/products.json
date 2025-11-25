@@ -1,0 +1,201 @@
+[
+  {
+    "id": "p001",
+    "name": "Roxel Interior White 1L",
+    "brand": "Roxel",
+    "price": 790,
+    "volume": 1,
+    "type": "Интерьерная",
+    "image": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400",
+    "shortDescription": "Белая интерьерная краска премиум качества",
+    "description": "Roxel Interior White — это высококачественная интерьерная краска на водной основе. Идеально подходит для покраски стен и потолков в жилых помещениях. Обладает отличной укрывистостью и создаёт гладкое матовое покрытие. Экологически безопасна, не имеет запаха и быстро сохнет.",
+    "characteristics": {
+      "base": "водная",
+      "coverage": "10-12 м²/л",
+      "dryingTime": "1-2 часа",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["интерьер", "водная", "белая"]
+  },
+  {
+    "id": "p002",
+    "name": "Roxel Facade Premium 5L",
+    "brand": "Roxel",
+    "price": 3290,
+    "volume": 5,
+    "type": "Фасадная",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400",
+    "shortDescription": "Фасадная краска для наружных работ",
+    "description": "Roxel Facade Premium — профессиональная фасадная краска, обеспечивающая надёжную защиту зданий от атмосферных воздействий. Устойчива к ультрафиолету, перепадам температур и влаге. Сохраняет цвет и блеск на протяжении многих лет.",
+    "characteristics": {
+      "base": "акриловая",
+      "coverage": "8-10 м²/л",
+      "dryingTime": "2-4 часа",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["фасад", "наружная", "устойчивая"]
+  },
+  {
+    "id": "p003",
+    "name": "Roxel Auto Metallic 0.5L",
+    "brand": "Roxel",
+    "price": 1890,
+    "volume": 0.5,
+    "type": "Автомобильная",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400",
+    "shortDescription": "Металлическая краска для автомобилей",
+    "description": "Roxel Auto Metallic — специальная краска для покраски автомобилей с эффектом металлика. Обеспечивает стойкое покрытие с превосходным блеском. Устойчива к механическим воздействиям и химическим реагентам.",
+    "characteristics": {
+      "base": "полиуретановая",
+      "coverage": "6-8 м²/л",
+      "dryingTime": "4-6 часов",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["авто", "металлик", "профессиональная"]
+  },
+  {
+    "id": "p004",
+    "name": "Roxel Interior Pastel 2.5L",
+    "brand": "Roxel",
+    "price": 1890,
+    "volume": 2.5,
+    "type": "Интерьерная",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400",
+    "shortDescription": "Пастельные оттенки для интерьера",
+    "description": "Roxel Interior Pastel — коллекция нежных пастельных оттенков для создания уютной атмосферы в доме. Краска легко наносится, не оставляет разводов и подходит для любых типов поверхностей.",
+    "characteristics": {
+      "base": "водная",
+      "coverage": "9-11 м²/л",
+      "dryingTime": "1-2 часа",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["интерьер", "пастель", "декоративная"]
+  },
+  {
+    "id": "p005",
+    "name": "Roxel Facade Classic 10L",
+    "brand": "Roxel",
+    "price": 5490,
+    "volume": 10,
+    "type": "Фасадная",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400",
+    "shortDescription": "Классическая фасадная краска большого объёма",
+    "description": "Roxel Facade Classic — экономичное решение для покраски больших площадей. Отличное соотношение цена-качество. Подходит для покраски фасадов домов, заборов и других наружных поверхностей.",
+    "characteristics": {
+      "base": "акриловая",
+      "coverage": "7-9 м²/л",
+      "dryingTime": "3-5 часов",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["фасад", "экономичная", "большой объем"]
+  },
+  {
+    "id": "p006",
+    "name": "Roxel Interior Gloss 1L",
+    "brand": "Roxel",
+    "price": 890,
+    "volume": 1,
+    "type": "Интерьерная",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400",
+    "shortDescription": "Глянцевая интерьерная краска",
+    "description": "Roxel Interior Gloss создаёт эффектное глянцевое покрытие, которое легко моется и долго сохраняет свой внешний вид. Идеально подходит для кухонь, ванных комнат и других помещений с повышенной влажностью.",
+    "characteristics": {
+      "base": "водная",
+      "coverage": "10-12 м²/л",
+      "dryingTime": "2-3 часа",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["интерьер", "глянец", "моющаяся"]
+  },
+  {
+    "id": "p007",
+    "name": "Roxel Auto Solid 1L",
+    "brand": "Roxel",
+    "price": 2190,
+    "volume": 1,
+    "type": "Автомобильная",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400",
+    "shortDescription": "Однотонная автомобильная краска",
+    "description": "Roxel Auto Solid — профессиональная однотонная краска для автомобилей. Обеспечивает равномерное покрытие без разводов. Доступна в широкой палитре цветов.",
+    "characteristics": {
+      "base": "полиуретановая",
+      "coverage": "6-8 м²/л",
+      "dryingTime": "4-6 часов",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["авто", "однотонная", "профессиональная"]
+  },
+  {
+    "id": "p008",
+    "name": "Roxel Interior Matte 3L",
+    "brand": "Roxel",
+    "price": 2490,
+    "volume": 3,
+    "type": "Интерьерная",
+    "image": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=400",
+    "shortDescription": "Матовое покрытие для интерьера",
+    "description": "Roxel Interior Matte создаёт изысканное матовое покрытие, скрывающее мелкие неровности стен. Не бликует и создаёт уютную атмосферу в помещении.",
+    "characteristics": {
+      "base": "водная",
+      "coverage": "9-11 м²/л",
+      "dryingTime": "1-2 часа",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["интерьер", "матовая", "декоративная"]
+  },
+  {
+    "id": "p009",
+    "name": "Roxel Facade Weatherproof 5L",
+    "brand": "Roxel",
+    "price": 3890,
+    "volume": 5,
+    "type": "Фасадная",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400",
+    "shortDescription": "Водостойкая фасадная краска",
+    "description": "Roxel Facade Weatherproof — премиум фасадная краска с усиленной защитой от влаги и ультрафиолета. Идеально подходит для регионов с суровым климатом и повышенной влажностью.",
+    "characteristics": {
+      "base": "акриловая",
+      "coverage": "8-10 м²/л",
+      "dryingTime": "2-4 часа",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["фасад", "водостойкая", "премиум"]
+  },
+  {
+    "id": "p010",
+    "name": "Roxel Auto Pearl 0.5L",
+    "brand": "Roxel",
+    "price": 2490,
+    "volume": 0.5,
+    "type": "Автомобильная",
+    "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400",
+    "shortDescription": "Перламутровая краска для авто",
+    "description": "Roxel Auto Pearl — эксклюзивная перламутровая краска, создающая неповторимый эффект перелива цветов. Премиум качество для самых требовательных клиентов.",
+    "characteristics": {
+      "base": "полиуретановая",
+      "coverage": "5-7 м²/л",
+      "dryingTime": "6-8 часов",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["авто", "перламутр", "премиум"]
+  },
+  {
+    "id": "p011",
+    "name": "Roxel Interior Satin 1L",
+    "brand": "Roxel",
+    "price": 850,
+    "volume": 1,
+    "type": "Интерьерная",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400",
+    "shortDescription": "Сатин для интерьера",
+    "description": "Roxel Interior Satin — универсальная краска с эффектом сатина. Сочетает в себе преимущества матовой и глянцевой краски, создавая элегантное покрытие.",
+    "characteristics": {
+      "base": "водная",
+      "coverage": "10-12 м²/л",
+      "dryingTime": "1-2 часа",
+      "manufacturer": "Roxel Paint Industries"
+    },
+    "tags": ["интерьер", "сатин", "универсальная"]
+  }
+]
+
